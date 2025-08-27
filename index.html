@@ -1,0 +1,238 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MURALITHARAN S | Portfolio</title>
+  <meta name="description" content="Portfolio of Muralitharan S: Software Engineer specializing in Embedded Systems, IoT, and Real-time Data Acquisition." />
+  <link rel="icon" href="assets/portfolio.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-black">
+  <!-- Navbar -->
+  <nav class="fixed top-0 inset-x-0 bg-black-900 backdrop-blur border-b z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex gap-6">
+      <a href="#home" class="font-regular"><span class="font-bold">MURALITHARAN S</span> | Software Engineer</a>
+      <div class="ml-auto flex gap-4">
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#skills" class="hover:underline">Skills</a>
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#experience" class="hover:underline">Experience</a>
+        <a href="#leadership" class="hover:underline">Leadership</a>
+        <a href="#achievements" class="hover:underline">Achievements</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="min-h-screen flex items-center justify-center text-center px-6">
+    <div class="mt-20">
+      <h1 class="text-5xl font-bold ">Hi, I’m <span class="text-blue-600">MURALITHARAN S</h1>
+
+      <p class="mt-4 text-lg">Software Engineer | Embedded Systems | IoT</p>
+      <div class="mt-6 flex gap-4 justify-center">
+        <a href="#about" class="px-5 py-3 border rounded-xl">About</a>
+        <a href="#skilss" class="px-5 py-3 border rounded-xl">Skills</a>
+        <a href="#experience" class="px-5 py-3 border rounded-xl">Experience</a>
+        <a href="#projects" class="px-5 py-3 border rounded-xl">Projects</a>
+        <a href="#leadership" class="px-5 py-3 border rounded-xl">Leadership</a>
+        <a href="#achievements" class="px-5 py-3 border rounded-xl">Achievements</a>
+        <a href="assets/resume.pdf" class="px-5 py-3 border rounded-xl">Download Resume</a>
+      </div>
+    </div>
+  </header>
+    <!-- About -->
+    <section id="about" class="py-20 bg-white"> 
+        <div class="max-w-6xl mx-auto px-6"> 
+            <h2 class="text-3xl font-bold mb-8 "> About <img src="assets/about.png" class="w-8 h-8 ml-3 inline-block" alt="Info Icon"> </h2>
+
+        <p class="text-lg">
+        Results-driven Software Engineer with hands-on experience in embedded systems, IoT development, and real-time data 
+        acquisition. Proficient in Python, C, and Java, with a strong foundation in hardware-software integration and system 
+        design. Proven leadership in cross-functional teams, delivering scalable solutions across academic and industry projects.
+        </p>
+    </div>
+    </section>
+
+
+
+    <!-- Skills -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-8">Skills<img src="assets/skills.png" class="w-8 h-8 ml-3 inline-block" alt="Skill Icon"> </h2>
+        <p ><span class="font-bold">Programming Languages:</span>  Python, Java, C, HTML, Embedded C. </p>
+        <p class="mt-2"><span class="font-bold">Operating Systems:</span>  Windows, Linux. </p>
+        <p class="mt-2"><span class="font-bold">Databases:</span>  SQL, RDBMS.</p>
+        <p class="mt-2"><span class="font-bold">Embedded Platforms: </span>   Raspberry Pi, Pixhawk, ESP 32, Arduino UNO.</p>
+        <p class="mt-2"><span class="font-bold">Wireless Protocols:</span>  Gps, INRSS(NavIC), Navigation Systems, WiFi, Bluetooth. </p>
+        <p class="mt-2"><span class="font-bold">Multimedia and Processing: </span>   Data Visualization, Latency Reduction, TensorFlow Lite, Real-Time Streaming.</p>
+        <p class="mt-2"><span class="font-bold">Tools:</span>  MATLAB, Visual Studio, Mission Planner, Adobe tools, Microsoft tools, VisualGps, NavSpark.</p>
+        <p class="mt-2"><span class="font-bold">Core Concepts:</span>  OOPS, Memory Management, Data Structures.</p>
+        </div>
+    </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 bg-white text-black">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-8">Projects<img src="assets/project.png" class="w-8 h-8 ml-3 inline-block" alt="Project Icon"> </h2>
+      <div class="grid md:grid-cols-3 lg:grid-cols-3 gap-3 items-start">
+
+        <!-- Project 1 -->
+        <div class="relative p-5 rounded-xl border bg-gray-50">
+          <button onclick="toggleProject(this)" 
+                  class="w-full text-left text-xl font-semibold flex justify-between items-center">
+            Blood Pressure Monitoring System
+            <span class="transition-transform duration-300">➤</span>
+          </button>
+          <div class="hidden mt-3 text-sm">
+            <p class="text-sm text-gray-600">Jan 2025 – April 2025 | PSG College of Technology</p>
+            <p class="mt-2">A project focusing on health monitoring through advanced sensor technology </p>
+            <ul class="list-disc pl-8 mt-4 text-sm">
+            <li>Real-time physiological data acquisition with 95% accuracy vs. clinical benchmarks. </li>
+            <li>BP prediction within ±5mmHg error margin using TensorFlow Lite edge deployment. </li>
+            <li>Continuous health tracking with 40% faster processing vs. traditional methods.</li>
+            </ul>
+          <p class="mt-2"><span class="font-bold">Tools and Technologies:</span> Python, Linux, TensorFlow Lite, PPG Signals, Raspberry Pi, PPG Sensor. </p>
+          </div>
+        </div>
+
+        <div class="relative p-6 rounded-2xl border bg-gray-50">
+          <button onclick="toggleProject(this)" 
+                  class="w-full text-left text-xl font-semibold flex justify-between items-center">
+            Race Track Monitoring System 
+            <span class="transition-transform duration-300">➤</span>
+          </button>
+          <div class="hidden mt-3 text-sm">
+            <p class="text-sm text-gray-600">May 2024 – Jul 2024 | PSG College of Technology</p>
+            <p class="mt-2">A project focusing on Enhanced Navigation & Real-Time Monitoring System </p>
+            <ul class="list-disc pl-8 mt-4 text-sm">
+            <li> Developed a real-time mobile-compatible dashboard (HTML/Python) for live performance tracking, 
+            reducing data delays by 25%. </li>
+            <li> Integrated MPU6050 sensors for motion analytics, enabling UX improvements via gesture-based controls.  </li>
+            <li> Automated data pipeline from sensors to cloud storage, reducing manual analysis time by 40% while 
+            maintaining 99.9% data accuracy. </li>
+            </ul>
+          <p class="mt-2"><span class="font-bold">Tools and Technologies:</span> Python, HTML, MPU6050 Sensor, Flask Framework, SD Card file System, Data Visualization 
+            tools. </p>
+          </div>
+        </div>
+
+
+        <div class="relative p-5 rounded-2xl border bg-gray-50">
+          <button onclick="toggleProject(this)" 
+                  class="w-full text-left text-xl font-semibold flex justify-between items-center">
+            NavIC GPS Integration for Drones 
+            <span class="transition-transform duration-300">➤</span>
+          </button>
+          <div class="hidden mt-3 text-sm">
+            <p class="text-sm text-gray-600">Jan 2024 – April 2024 | PSG College of Technology</p>
+            <p class="mt-2">An integration project focused on improving drone navigation capabilities  </p>
+            <ul class="list-disc pl-8 mt-4 text-sm">
+            <li>Reduced positional drift by 60% through custom C-based GPS logic, demonstrating expertise in low-level 
+            system optimization. </li>
+            <li> Integrated India's NavIC (IRNSS) system with Pixhawk flight controller, achieving less than 2m positional accuracy 
+            for resource-constrained devices.  </li>
+            <li>Designed waypoint navigation algorithms in C, improving route-following precision by 45% - relevant for 
+            location-based reading features and page tracking. </li>
+            </ul>
+          <p class="mt-2"><span class="font-bold">Tools and Technologies:</span> Pixhawk, Mission Planner, Gps, INRSS(NavIC), NavSpark, VisualGps.  </p>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-8">Experience<img src="assets/experience.png" class="w-8 h-8 ml-3 inline-block" alt="Experience Icon"> </h2>
+      <div class="space-y-6">
+        <div class="p-5 rounded-xl border bg-gray-50">
+          <h3 class="font-semibold text-xl">Intern Software Developer - SkyX Aerospace Pvt. Ltd</h3>
+          <p class="text-sm text-gray-600">May 2024 – Jun 2024 | Coimbatore</p>
+          <ul class="list-disc pl-6 mt-3 text-sm">
+            <li>Built a cross-platform dashboard to visualize sensor data, improving debugging by 40%.</li>
+            <li>Optimized telemetry software, reducing latency by 30%.</li>
+            <li>Validated drone system performance, improving navigation accuracy by 75%.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <section id="leadership" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-8">Leadership<img src="assets/leadership.png" class="w-8 h-8 ml-3 inline-block" alt="Leadership Icon"> </h2>
+      <div class="space-y-6">
+        <div class="p-5 rounded-xl border bg-gray-50">
+          <h3 class="font-semibold text-xl">Design Team Head – IEEE Student Chapter 12951</h3>
+          <p class="text-sm text-gray-600">Jun 2023 – Apr 2025 | PSG College of Technology</p>
+          <p class="text-sm mt-2">Led visual and promotional design for technical symposiums (ATOM 2K23,24, SRiSHTi 2K23,24).</p>
+        </div>
+        <div class="p-5 rounded-xl border bg-gray-50">
+          <h3 class="font-semibold text-xl">Design Team Head – Tamil Mandram</h3>
+          <p class="text-sm text-gray-600">Oct 2022 – Apr 2025 | PSG College of Technology</p>
+          <p class="text-sm mt-2">Organized and designed stage and posters for debate and drama events.</p>
+        </div>
+        <div class="p-5 rounded-xl border bg-gray-50">
+          <h3 class="font-semibold text-xl">Media Team Member – Entrepreneurs Club</h3>
+          <p class="text-sm text-gray-600">Apr 2023 – Apr 2025 | PSG College of Technology</p>
+          <p class="text-sm mt-2">Coordinated content creation and event documentation for Entrepreneur talks and Workshops (ENEXT23,24,25).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-8">Achievements<img src="assets/achievement.png" class="w-8 h-8 ml-3 inline-block" alt="Achievements Icon"> </h2>
+      <ul class="list-disc pl-6 space-y-2 text-sm">
+        <li>🏆 1st place in <b>FORENSICST</b> – non-technical event under KRIYA 2023 (PSG College of Technology).</li>
+        <li>🥈 2nd place in <b>SPONTANOVA</b> – non-technical event under DECIBELS 2023 (ECE Association, PSG College of Technology).</li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <!-- Contact -->
+  <section id="contact" class="py-20">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-4">Contact<img src="assets/contact.png" class="w-8 h-8 ml-3 inline-block" alt="Contact Icon"> </h2>
+      <p class="mb-2"><b>Mail.Id: </b><a class="underline" href="mailto:muralivijai64@gmail.com">muralivijai64@gmail.com</a></p>
+      <p><b>LinkedIn: </b><a class="underline" href="https://www.linkedin.com/in/muralitharan-s-7a1804280">LinkedIn</a></p>
+      <p class="mt-4 text-gray-600"><b>Mobile: </b> +91 9345817559</p>
+    </div>
+  </section>
+   
+  <!-- Footer -->
+  <footer class="py-8 text-center text-sm text-gray-500">© 2025 Muralitharan S</footer>
+
+  <!-- Toggle Script -->
+    <script>
+    function toggleProject(button) {
+        const content = button.nextElementSibling;
+        const arrow = button.querySelector("span");
+
+        // Close all other projects
+        document.querySelectorAll("#projects .relative > div").forEach(div => {
+        if (div !== content) {
+            div.classList.add("hidden");
+            div.previousElementSibling.querySelector("span").style.transform = "rotate(0deg)";
+        }
+        });
+
+        // Toggle clicked one
+        content.classList.toggle("hidden");
+        arrow.style.transform = content.classList.contains("hidden")
+        ? "rotate(0deg)"
+        : "rotate(90deg)";
+    }
+    </script>
+
+</body>
+</html>
