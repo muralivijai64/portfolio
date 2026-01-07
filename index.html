@@ -29,11 +29,10 @@
   <header id="home" class="min-h-screen flex items-center justify-center text-center px-6">
     <div class="mt-20">
       <h1 class="text-5xl font-bold ">Hi, I’m <span class="text-blue-600">MURALITHARAN S</h1>
-
-      <p class="mt-4 text-lg">Software Engineer | Embedded Systems | IoT</p>
+      <p class="mt-4 text-lg">Software Engineer</p>
       <div class="mt-6 flex gap-4 justify-center">
         <a href="#about" class="px-5 py-3 border rounded-xl">About</a>
-        <a href="#skilss" class="px-5 py-3 border rounded-xl">Skills</a>
+        <a href="#skills" class="px-5 py-3 border rounded-xl">Skills</a>
         <a href="#experience" class="px-5 py-3 border rounded-xl">Experience</a>
         <a href="#projects" class="px-5 py-3 border rounded-xl">Projects</a>
         <a href="#leadership" class="px-5 py-3 border rounded-xl">Leadership</a>
@@ -48,9 +47,9 @@
             <h2 class="text-3xl font-bold mb-8 "> About <img src="assets/about.png" class="w-8 h-8 ml-3 inline-block" alt="Info Icon"> </h2>
 
         <p class="text-lg">
-        Results-driven Software Engineer with hands-on experience in embedded systems, IoT development, and real-time data 
-        acquisition. Proficient in Python, C, and Java, with a strong foundation in hardware-software integration and system 
-        design. Proven leadership in cross-functional teams, delivering scalable solutions across academic and industry projects.
+        I’m a Software Engineer with a strong foundation in Data Structures & Algorithms and hands-on experience building scalable backend and full-stack systems. I enjoy turning complex problems into clean, reliable software—whether that means designing APIs, optimizing data pipelines, or orchestrating intelligent systems.
+        My experience spans real-time backend services, agentic AI systems, and production-oriented projects. I’ve built modular, maintainable systems using Python, REST APIs, SQL, and modern AI frameworks, with a strong emphasis on performance, code quality, and scalability. During my internship and academic projects, I’ve collaborated across teams to deliver measurable improvements in system accuracy, latency, and reliability.
+        I’m particularly interested in backend engineering and applied AI, where thoughtful system design meets real-world impact. I’m actively seeking Software Engineer roles where I can contribute to high-quality products, learn from strong engineering teams, and grow into a high-impact engineer.
         </p>
     </div>
     </section>
@@ -61,13 +60,14 @@
     <section id="skills" class="py-20 bg-white">
         <div class="max-w-6xl mx-auto px-6">
         <h2 class="text-3xl font-bold mb-8">Skills<img src="assets/skills.png" class="w-8 h-8 ml-3 inline-block" alt="Skill Icon"> </h2>
-        <p ><span class="font-bold">Programming Languages:</span>  Python, Java, C, HTML, Embedded C. </p>
+        <p ><span class="font-bold">Programming Languages:</span>  Python, Java, C, HTML, Embedded C </p>
         <p class="mt-2"><span class="font-bold">Operating Systems:</span>  Windows, Linux. </p>
+        <p class="mt-2"><span class="font-bold">Web / Backend:</span> Flask, Basic React, REST APIs, Django (fundamentals). </p>
         <p class="mt-2"><span class="font-bold">Databases:</span>  SQL, RDBMS.</p>
+        <p class="mt-2"><span class="font-bold">AI / ML Exposure: </span>  TensorFlow Lite, Signal Processing, LLM APIs (beginner).</p>
         <p class="mt-2"><span class="font-bold">Embedded Platforms: </span>   Raspberry Pi, Pixhawk, ESP 32, Arduino UNO.</p>
         <p class="mt-2"><span class="font-bold">Wireless Protocols:</span>  Gps, INRSS(NavIC), Navigation Systems, WiFi, Bluetooth. </p>
-        <p class="mt-2"><span class="font-bold">Multimedia and Processing: </span>   Data Visualization, Latency Reduction, TensorFlow Lite, Real-Time Streaming.</p>
-        <p class="mt-2"><span class="font-bold">Tools:</span>  MATLAB, Visual Studio, Mission Planner, Adobe tools, Microsoft tools, VisualGps, NavSpark.</p>
+        <p class="mt-2"><span class="font-bold">Tools:</span>  Amplitude (basic), MATLAB, Visual Studio, Mission Planner, Adobe tools, Microsoft tools, VisualGps, NavSpark.</p>
         <p class="mt-2"><span class="font-bold">Core Concepts:</span>  OOPS, Memory Management, Data Structures.</p>
         </div>
     </section>
@@ -79,7 +79,25 @@
       <div class="grid md:grid-cols-3 lg:grid-cols-3 gap-3 items-start">
 
         <!-- Project 1 -->
-        <div class="relative p-5 rounded-xl border bg-gray-50">
+         <div class="relative p-5 rounded-2xl border bg-gray-50">
+          <button onclick="toggleProject(this)" 
+                  class="w-full text-left text-xl font-semibold flex justify-between items-center">
+            Multi-Agent Content Generation System
+            <span class="transition-transform duration-300">➤</span>
+          </button>
+          <div class="hidden mt-3 text-sm">
+            <p class="text-sm text-gray-600">Dec 2025 | Personal Project</p>
+            <p class="mt-2">An agentic AI system designed to orchestrate multi-step reasoning and task execution using modular agents </p>
+            <ul class="list-disc pl-8 mt-4 text-sm">
+            <li>Built an agent-based orchestration framework using LangGraph to manage task planning, state transitions, and agent coordination.</li>
+            <li>Integrated LLM-powered reasoning and tool selection to dynamically decompose user queries and execute workflows end-to-end. </li>
+            <li>Implemented reusable utilities for state management, prompt handling, and error recovery, improving scalability and reliability.</li>
+            </ul>
+          <p class="mt-2"><span class="font-bold">Tools and Technologies:</span>Python, LangChain, LangGraph, Google Gemini API, Agentic AI, LLM Orchestration, Git. </p>
+          </div>
+        </div>
+
+        <div class="relative p-5 rounded-2xl border bg-gray-50">
           <button onclick="toggleProject(this)" 
                   class="w-full text-left text-xl font-semibold flex justify-between items-center">
             Blood Pressure Monitoring System
@@ -97,10 +115,11 @@
           </div>
         </div>
 
-        <div class="relative p-6 rounded-2xl border bg-gray-50">
+        <div class="relative p-5 rounded-2xl border bg-gray-50">
           <button onclick="toggleProject(this)" 
                   class="w-full text-left text-xl font-semibold flex justify-between items-center">
-            Race Track Monitoring System 
+            Race Track Monitoring 
+            System 
             <span class="transition-transform duration-300">➤</span>
           </button>
           <div class="hidden mt-3 text-sm">
@@ -203,9 +222,10 @@
   <section id="contact" class="py-20">
     <div class="max-w-3xl mx-auto px-6 text-center">
       <h2 class="text-3xl font-bold mb-4">Contact<img src="assets/contact.png" class="w-8 h-8 ml-3 inline-block" alt="Contact Icon"> </h2>
-      <p class="mb-2"><b>Mail.Id: </b><a class="underline" href="mailto:muralivijai64@gmail.com">muralivijai64@gmail.com</a></p>
-      <p><b>LinkedIn: </b><a class="underline" href="https://www.linkedin.com/in/muralitharan-s-7a1804280">LinkedIn</a></p>
-      <p class="mt-4 text-gray-600"><b>Mobile: </b> +91 9345817559</p>
+      <p class="mb-2"><b>Mail.Id: </b><a class="text-lg" href="mailto:muralivijai64@gmail.com"> muralivijai64@gmail.com</a></p>
+      <p><b>LinkedIn: </b><a class="text-lg" href="https://www.linkedin.com/in/muralitharan-s-7a1804280"> LinkedIn</a></p>
+      <p><b>GitHub:</b><a class="text-lg" href="https://github.com/muralivijai64" target="_blank"> github.com/muralivijai64</a></p>
+      <p class="text-lg"><b>Mobile: </b> +91 9345817559</p>
     </div>
   </section>
    
