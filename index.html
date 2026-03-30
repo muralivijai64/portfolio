@@ -60,15 +60,15 @@
     <section id="skills" class="py-20 bg-white">
         <div class="max-w-6xl mx-auto px-6">
         <h2 class="text-3xl font-bold mb-8">Skills<img src="assets/skills.png" class="w-8 h-8 ml-3 inline-block" alt="Skill Icon"> </h2>
-        <p ><span class="font-bold">Programming Languages:</span>  Python, Java, C, HTML, Embedded C </p>
-        <p class="mt-2"><span class="font-bold">Operating Systems:</span>  Windows, Linux. </p>
-        <p class="mt-2"><span class="font-bold">Web / Backend:</span> Flask, Basic React, REST APIs, Django (fundamentals). </p>
-        <p class="mt-2"><span class="font-bold">Databases:</span>  SQL, RDBMS.</p>
-        <p class="mt-2"><span class="font-bold">AI / ML Exposure: </span>  TensorFlow Lite, Signal Processing, LLM APIs (beginner).</p>
+        <p ><span class="font-bold">Programming Languages:</span>  Python, Java, C, HTML, JavaScript, Embedded C. </p>
+        <p class="mt-2"><span class="font-bold">Backend & APIs:</span>   FastAPI, Flask, REST APIs, Django (fundamentals). </p>
+        <p class="mt-2"><span class="font-bold">AI / ML:</span> LLM Integration (Groq, Gemini), LangChain, LangGraph, TensorFlow Lite, Prompt Engineering. </p>
+        <p class="mt-2"><span class="font-bold">Databases: </span>   SQLite, SQL, RDBMS — schema design, indexing, multi-table JOINs.</p>
+        <p class="mt-2"><span class="font-bold">Graph & Visualisation: </span>   NetworkX, Pyvis, Data Visualisation Tools.</p>
         <p class="mt-2"><span class="font-bold">Embedded Platforms: </span>   Raspberry Pi, Pixhawk, ESP 32, Arduino UNO.</p>
         <p class="mt-2"><span class="font-bold">Wireless Protocols:</span>  Gps, INRSS(NavIC), Navigation Systems, WiFi, Bluetooth. </p>
-        <p class="mt-2"><span class="font-bold">Tools:</span>  Amplitude (basic), MATLAB, Visual Studio, Mission Planner, Adobe tools, Microsoft tools, VisualGps, NavSpark.</p>
-        <p class="mt-2"><span class="font-bold">Core Concepts:</span>  OOPS, Memory Management, Data Structures.</p>
+        <p class="mt-2"><span class="font-bold">Tools & Platforms:</span>   Git, GitHub, MATLAB, Visual Studio, Mission Planner, Linux, Windows.</p>
+        <p class="mt-2"><span class="font-bold">Core Concepts:</span>  Data Structures & Algorithms, OOP, Memory Management, System Performance Optimisation.</p>
         </div>
     </section>
 
@@ -82,18 +82,34 @@
          <div class="relative p-5 rounded-2xl border bg-gray-50">
           <button onclick="toggleProject(this)" 
                   class="w-full text-left text-xl font-semibold flex justify-between items-center">
+            GraphMind — SAP Order-to-Cash Knowledge Graph & NL Query System 
+            <span class="transition-transform duration-300">➤</span>
+          </button>
+          <div class="hidden mt-3 text-sm">
+            <p class="text-sm text-gray-600">March 2026 | Personal Project</p>
+            <ul class="list-disc pl-8 mt-4 text-sm">
+            <li>Ingested a real SAP O2C dataset (11 tables, JSONL) into a normalised SQLite database and constructed a directed knowledge graph (NetworkX + Pyvis) representing the full flow: Customer → Sales Order → Product → Delivery → Billing → Journal Entry, with hover-accessible node metadata. </li>
+            <li>Built an LLM-to-SQL pipeline (Groq LLaMA 3.1, schema-injected few-shot prompt) with a FastAPI backend that classifies query results against pre-loaded entity ID sets in O(1) time, dynamically highlighting matched nodes in the graph UI.  </li>
+            <li>Implemented a two-layer guardrail system (keyword domain filter + schema-constrained prompting) and broken-flow detection to surface revenue leakage and data integrity issues across the Order-to-Cash pipeline. </li>
+            </ul>
+          <p class="mt-2"><span class="font-bold">Technologies:</span> Python, FastAPI, SQLite, NetworkX, Pyvis, Groq API, LLaMA 3.1 8B, REST APIs, HTML, JavaScript, python-dotenv, Git. </p>
+          </div>
+        </div>
+
+        <div class="relative p-5 rounded-2xl border bg-gray-50">
+          <button onclick="toggleProject(this)" 
+                  class="w-full text-left text-xl font-semibold flex justify-between items-center">
             Multi-Agent Content Generation System
             <span class="transition-transform duration-300">➤</span>
           </button>
           <div class="hidden mt-3 text-sm">
             <p class="text-sm text-gray-600">Dec 2025 | Personal Project</p>
-            <p class="mt-2">An agentic AI system designed to orchestrate multi-step reasoning and task execution using modular agents </p>
             <ul class="list-disc pl-8 mt-4 text-sm">
-            <li>Built an agent-based orchestration framework using LangGraph to manage task planning, state transitions, and agent coordination.</li>
-            <li>Integrated LLM-powered reasoning and tool selection to dynamically decompose user queries and execute workflows end-to-end. </li>
-            <li>Implemented reusable utilities for state management, prompt handling, and error recovery, improving scalability and reliability.</li>
+            <li>Built an agent-based orchestration framework using LangGraph to manage task planning, state transitions, and multi-agent coordination for complex multi-step workflows. </li>
+            <li>Integrated LLM-powered reasoning and dynamic tool selection to autonomously decompose user queries and execute workflows end-to-end with reusable state management utilities.  </li>
+            <li>Implemented reusable utilities for state management, prompt handling, and error recovery, improving scalability and reliability. </li>
             </ul>
-          <p class="mt-2"><span class="font-bold">Tools and Technologies:</span>Python, LangChain, LangGraph, Google Gemini API, Agentic AI, LLM Orchestration, Git. </p>
+          <p class="mt-2"><span class="font-bold">Technologies:</span>Python, LangChain, LangGraph, Google Gemini API, Agentic AI, LLM Orchestration, Git. </p>
           </div>
         </div>
 
@@ -105,34 +121,27 @@
           </button>
           <div class="hidden mt-3 text-sm">
             <p class="text-sm text-gray-600">Jan 2025 – April 2025 | PSG College of Technology</p>
-            <p class="mt-2">A project focusing on health monitoring through advanced sensor technology </p>
             <ul class="list-disc pl-8 mt-4 text-sm">
-            <li>Real-time physiological data acquisition with 95% accuracy vs. clinical benchmarks. </li>
-            <li>BP prediction within ±5mmHg error margin using TensorFlow Lite edge deployment. </li>
-            <li>Continuous health tracking with 40% faster processing vs. traditional methods.</li>
+            <li>Deployed a TensorFlow Lite model on Raspberry Pi for real-time on-device BP prediction from PPG sensor signals, achieving 95% clinical accuracy and a ±5 mmHg error margin.  </li>
+            <li>Optimised the inference pipeline for edge hardware, achieving 40% faster processing versus traditional methods. </li>
             </ul>
-          <p class="mt-2"><span class="font-bold">Tools and Technologies:</span> Python, Linux, TensorFlow Lite, PPG Signals, Raspberry Pi, PPG Sensor. </p>
+          <p class="mt-2"><span class="font-bold">Technologies:</span> Python, Linux, TensorFlow Lite, PPG Signals, Raspberry Pi, PPG Sensor. </p>
           </div>
         </div>
 
         <div class="relative p-5 rounded-2xl border bg-gray-50">
           <button onclick="toggleProject(this)" 
                   class="w-full text-left text-xl font-semibold flex justify-between items-center">
-            Race Track Monitoring 
-            System 
+            Race Track Monitoring System 
             <span class="transition-transform duration-300">➤</span>
           </button>
           <div class="hidden mt-3 text-sm">
             <p class="text-sm text-gray-600">May 2024 – Jul 2024 | PSG College of Technology</p>
-            <p class="mt-2">A project focusing on Enhanced Navigation & Real-Time Monitoring System </p>
             <ul class="list-disc pl-8 mt-4 text-sm">
-            <li> Developed a real-time mobile-compatible dashboard (HTML/Python) for live performance tracking, 
-            reducing data delays by 25%. </li>
-            <li> Integrated MPU6050 sensors for motion analytics, enabling UX improvements via gesture-based controls.  </li>
-            <li> Automated data pipeline from sensors to cloud storage, reducing manual analysis time by 40% while 
-            maintaining 99.9% data accuracy. </li>
+            <li> Developed a real-time mobile-compatible dashboard (HTML/Python/Flask) for live race performance tracking, reducing data delays by 25%.  </li>
+            <li> Automated an MPU6050 IMU sensor-to-storage data pipeline, cutting manual analysis time by 40% at 99.9% data accuracy.   </li>
             </ul>
-          <p class="mt-2"><span class="font-bold">Tools and Technologies:</span> Python, HTML, MPU6050 Sensor, Flask Framework, SD Card file System, Data Visualization 
+          <p class="mt-2"><span class="font-bold">Technologies:</span> Python, HTML, MPU6050 Sensor, Flask Framework, SD Card file System, Data Visualization 
             tools. </p>
           </div>
         </div>
@@ -146,16 +155,11 @@
           </button>
           <div class="hidden mt-3 text-sm">
             <p class="text-sm text-gray-600">Jan 2024 – April 2024 | PSG College of Technology</p>
-            <p class="mt-2">An integration project focused on improving drone navigation capabilities  </p>
             <ul class="list-disc pl-8 mt-4 text-sm">
-            <li>Reduced positional drift by 60% through custom C-based GPS logic, demonstrating expertise in low-level 
-            system optimization. </li>
-            <li> Integrated India's NavIC (IRNSS) system with Pixhawk flight controller, achieving less than 2m positional accuracy 
-            for resource-constrained devices.  </li>
-            <li>Designed waypoint navigation algorithms in C, improving route-following precision by 45% - relevant for 
-            location-based reading features and page tracking. </li>
+            <li>Integrated India's NavIC (IRNSS) satellite system with a Pixhawk flight controller using custom C-based GPS parsing, achieving sub-2m positional accuracy and reducing drift by 60%.  </li>
+            <li> Designed waypoint navigation algorithms in C, improving route-following precision by 45%.  </li>
             </ul>
-          <p class="mt-2"><span class="font-bold">Tools and Technologies:</span> Pixhawk, Mission Planner, Gps, INRSS(NavIC), NavSpark, VisualGps.  </p>
+          <p class="mt-2"><span class="font-bold">Technologies:</span> Pixhawk, Mission Planner, Gps, INRSS(NavIC), NavSpark, VisualGps.  </p>
           </div>
         </div>
 
@@ -173,9 +177,8 @@
           <h3 class="font-semibold text-xl">Intern Software Developer - SkyX Aerospace Pvt. Ltd</h3>
           <p class="text-sm text-gray-600">May 2024 – Jun 2024 | Coimbatore</p>
           <ul class="list-disc pl-6 mt-3 text-sm">
-            <li>Built a cross-platform dashboard to visualize sensor data, improving debugging by 40%.</li>
-            <li>Optimized telemetry software, reducing latency by 30%.</li>
-            <li>Validated drone system performance, improving navigation accuracy by 75%.</li>
+            <li>Optimised a real-time telemetry data pipeline in Python, reducing data latency by 30% and contributing to a 75% improvement in drone navigation accuracy. </li>
+            <li>Designed and validated a cross-platform sensor-data dashboard and conducted field testing, improving team debugging efficiency by 40%. </li>
           </ul>
         </div>
       </div>
